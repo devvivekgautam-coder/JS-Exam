@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+form {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+input {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.product-list {
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    align-items: center;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.product-list {
+    width: 300px;
+    height: 300px;
+    text-align: center;
+}

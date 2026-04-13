@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Scetion</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <h2>Add Product</h2>
+
+    <form id="form">
+        <input type="text" id="productName" placeholder="Product Name" required>
+        <input type="number" id="price" placeholder="Price" required>
+        <input type="text" id="url" placeholder="Image URL" required>
+        
+        <button id="btn">Add Product</button>
+    </form>
+
+    <br>
+    <button onclick="displayProducts()">View Products</button>
+
+    <div class="product-list" id="productList"></div>
+
+    <script src="./assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>
